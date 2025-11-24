@@ -10,3 +10,5 @@ This is a sample project for Git learning.
 ```bash
 pip install -r requirements.txt
 ```
+
+# 正在开发测试阶段，请勿使用
